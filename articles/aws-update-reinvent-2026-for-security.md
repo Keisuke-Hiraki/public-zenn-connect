@@ -3,7 +3,7 @@ title: "re:Invent 2026 の AWS セキュリティ・アイデンティティ・�
 emoji: "🗓️"
 type: "tech"
 topics: ["aws", "security", "reinvent"]
-published: false
+published: true
 publication_name: cscloud_blog
 ---
 
