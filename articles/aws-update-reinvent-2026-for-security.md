@@ -9,14 +9,14 @@ publication_name: cscloud_blog
 
 こんにちは、CSC の [CloudFastener](https://cloud-fastener.com/) というプロダクトで TAM のポジションで働いている平木です！
 
-re:Invent 本番と、その前に始まる通称 pre:Invent の期間は、AWS のアップデートが一気に出てきます。この記事では 2026年 11月 1日から 12月 7日までに発表された、セキュリティ・アイデンティティ・ガバナンスに関するアップデートを 146件にまとめました。
+re:Invent 本番と、その前に始まる通称 pre:Invent の期間は、AWS のアップデートが一気に出てきます。この記事では 2026年 11月 1日から 12月 7日までに発表された、セキュリティ・アイデンティティ・ガバナンスに関するアップデートを 145件にまとめました。
 
 各アップデートはタイトルを見出しにして「対象サービス」「公開日」「ステータス」「概要」を順に記載しています。気になるカテゴリから読んでください。
 
 :::message
 この記事の 5行まとめ
 
-- 対象期間は 2026/11/01 から 12/07 で、146件を 7カテゴリに整理しました
+- 対象期間は 2026/11/01 から 12/07 で、145件を 7カテゴリに整理しました
 - Security Hub が脆弱なソフトウェアの実行検知、SBOM インベントリ、Google Cloud 対応などを GA しています
 - IAM / EKS のエージェント・ワークロード ID や AWS Sign-In の Enterprise-Managed Authorization など、AI エージェントの認証・認可まわりの発表が目立ちます
 - AWS Continuum は GA と Gated Preview のものが混在しているので、ステータスを確認してください
@@ -55,21 +55,21 @@ re:Invent 本番と、その前に始まる通称 pre:Invent の期間は、AWS 
 | Gated Preview | 4 |
 | Private Preview | 1 |
 | Preview（公開範囲の記載なし） | 3 |
-| アップデート（API変更） | 22 |
+| アップデート（API変更） | 21 |
 | アップデート（リージョン拡大） | 1 |
 | アップデート（料金） | 2 |
-| 合計 | 146 |
+| 合計 | 145 |
 
 | カテゴリ | 件数 |
 | --- | --- |
 | 脅威検知・脆弱性管理 | 22 |
-| ネットワーク・アプリ防御 | 25 |
+| ネットワーク・アプリ防御 | 24 |
 | アイデンティティ・アクセス管理 | 40 |
 | データ保護・暗号化・鍵管理 | 23 |
 | ガバナンス・コンプライアンス・ログ | 22 |
 | AI/エージェントセキュリティ | 11 |
 | インシデント対応・運用 | 3 |
-| 合計 | 146 |
+| 合計 | 145 |
 
 ## 脅威検知・脆弱性管理
 
@@ -298,7 +298,7 @@ https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-amis-scanned-through-insp
 
 ## ネットワーク・アプリ防御
 
-ネットワーク・アプリ防御に関するアップデートが 25件ありました。公開日の新しい順に並べています。
+ネットワーク・アプリ防御に関するアップデートが 24件ありました。公開日の新しい順に並べています。
 
 ### AWS WAF の Web ACL を Amplify Gen 3 アプリに関連付け可能に
 
@@ -319,16 +319,6 @@ https://awsapichanges.com/archive/changes/3f9c5d-wafv2.html
 Amazon VPC SSE connect は、サードパーティの Security Service Edge サービスを AWS のネットワークファブリック内に組み込むマネージド機能です。プロバイダーのクラウドを経由する遠回りや VPC ごとのコネクタ用アプライアンスが不要になり、プライベートアプリ、パブリックアプリ、SaaS への安全なアクセス、脅威の検査、情報漏えい対策を一元管理できます。AWS Transit Gateway か AWS Cloud WAN 上のネットワークが前提で、提供開始時のプロバイダーは Cisco、Netskope、Versa Networks、29のリージョンで利用できます。
 
 https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/
-
-### Amazon EFS にマウント接続情報を取得する CreateMountSession を追加
-
-- 対象サービス: Amazon EFS
-- 公開日: 2026年11月29日
-- ステータス: アップデート（API変更）
-
-Amazon EFS に CreateMountSession が追加され、ファイルシステムの接続エンドポイントとして、アドレス、ポート、接続時に提示するシークレットトークンを取得できます。ただし NetworkOrigin に関するドキュメント記述は VPC 外からのマウントと食い違っており、詳細は AWS の公式ドキュメントでの確認が必要です。あわせて CreateMountTarget と DescribeMountTargets が、マウントターゲットの状態の詳細を示す StatusMessage を返すようになりました。
-
-https://awsapichanges.com/archive/changes/00b199-elasticfilesystem.html
 
 ### AWS WAF の Web ACL を Elastic Load Balancing for Envoy に関連付け可能に
 
@@ -1572,6 +1562,6 @@ https://awsapichanges.com/archive/changes/18a53d-abuse.html
 
 ## まとめ
 
-pre:Invent から re:Invent にかけての約 5週間で、セキュリティ関連のアップデートは 146件ありました。
+pre:Invent から re:Invent にかけての約 5週間で、セキュリティ関連のアップデートは 145件ありました。
 
 この記事がどなたかの役に立つと嬉しいです。
