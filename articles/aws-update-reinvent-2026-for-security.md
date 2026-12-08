@@ -9,14 +9,14 @@ publication_name: cscloud_blog
 
 こんにちは、CSC の [CloudFastener](https://cloud-fastener.com/) というプロダクトで TAM のポジションで働いている平木です！
 
-re:Invent 本番と、その前に始まる通称 pre:Invent の期間は、AWS のアップデートが一気に出てきます。この記事では 2026年 11月 1日から 12月 7日までに発表された、セキュリティ・アイデンティティ・ガバナンスに関するアップデートを 145件にまとめました。
+re:Invent 本番と、その前に始まる通称 pre:Invent の期間は、AWS のアップデートが一気に出てきます。この記事では 2026年 11月 1日から 12月 7日までに発表された、セキュリティ・アイデンティティ・ガバナンスに関するアップデートを 144件にまとめました。
 
 各アップデートはタイトルを見出しにして「対象サービス」「公開日」「ステータス」「概要」を順に記載しています。気になるカテゴリから読んでください。
 
 :::message
 この記事の 5行まとめ
 
-- 対象期間は 2026/11/01 から 12/07 で、145件を 7カテゴリに整理しました
+- 対象期間は 2026/11/01 から 12/07 で、144件を 7カテゴリに整理しました
 - Security Hub が脆弱なソフトウェアの実行検知、SBOM インベントリ、Google Cloud 対応などを GA しています
 - IAM / EKS のエージェント・ワークロード ID や AWS Sign-In の Enterprise-Managed Authorization など、AI エージェントの認証・認可まわりの発表が目立ちます
 - AWS Continuum は GA と Gated Preview のものが混在しているので、ステータスを確認してください
@@ -49,7 +49,7 @@ re:Invent 本番と、その前に始まる通称 pre:Invent の期間は、AWS 
 
 | ステータス | 件数 |
 | --- | --- |
-| GA | 108 |
+| GA | 107 |
 | Public Preview | 4 |
 | Public Preview / Gated Preview | 1 |
 | Gated Preview | 4 |
@@ -58,22 +58,22 @@ re:Invent 本番と、その前に始まる通称 pre:Invent の期間は、AWS 
 | アップデート（API変更） | 21 |
 | アップデート（リージョン拡大） | 1 |
 | アップデート（料金） | 2 |
-| 合計 | 145 |
+| 合計 | 144 |
 
 | カテゴリ | 件数 |
 | --- | --- |
-| 脅威検知・脆弱性管理 | 22 |
+| 脅威検知・脆弱性管理 | 21 |
 | ネットワーク・アプリ防御 | 24 |
 | アイデンティティ・アクセス管理 | 40 |
 | データ保護・暗号化・鍵管理 | 23 |
 | ガバナンス・コンプライアンス・ログ | 22 |
 | AI/エージェントセキュリティ | 11 |
 | インシデント対応・運用 | 3 |
-| 合計 | 145 |
+| 合計 | 144 |
 
 ## 脅威検知・脆弱性管理
 
-脅威検知・脆弱性管理に関するアップデートが 22件ありました。公開日の新しい順に並べています。
+脅威検知・脆弱性管理に関するアップデートが 21件ありました。公開日の新しい順に並べています。
 
 ### AWS Continuum for software supply chain を発表
 
@@ -184,16 +184,6 @@ https://aws.amazon.com/about-aws/whats-new/2026/11/inspector-code-ghes-private-n
 AWS Security Hub がリソースにインストールされているソフトウェアや利用状況から、そのリソースの事業上の重要度を推定するようになりました。タグ付けが不十分で重要度が Unknown になっていたリソースにも評価が付き、エクスポージャー findings の優先順位付けに使えます。追加の設定やタグ付けは不要で、Security Hub Essentials プランに追加料金なしで含まれます。
 
 https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-resource-criticality/
-
-### Amazon Corretto 2026年 11月のクリティカルセキュリティパッチ
-
-- 対象サービス: Amazon Corretto
-- 公開日: 2026年11月17日
-- ステータス: GA
-
-Amazon Corretto の 2026年11月分のクリティカルセキュリティパッチ更新が公開されました。LTS と Feature Release が対象で、Corretto 27、25、21、17、11、8 の各更新版ビルドが提供されています。Corretto のホームページからダウンロードできるほか、Linux では Apt、Yum、Apk リポジトリを設定して入手できます。
-
-https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-corretto-nov-2026-updates/
 
 ### AWS Security Hub が Google Cloud Platform に統合セキュリティ管理を拡張
 
@@ -1562,6 +1552,6 @@ https://awsapichanges.com/archive/changes/18a53d-abuse.html
 
 ## まとめ
 
-pre:Invent から re:Invent にかけての約 5週間で、セキュリティ関連のアップデートは 145件ありました。
+pre:Invent から re:Invent にかけての約 5週間で、セキュリティ関連のアップデートは 144件ありました。
 
 この記事がどなたかの役に立つと嬉しいです。
