@@ -3,7 +3,7 @@ title: "SCP でリージョン制限した環境でも、制限対象リージ�
 emoji: "🛡️"
 type: "idea"
 topics: ["aws", "guardduty", "securityhub", "organizations", "scp"]
-published: false
+published: true
 publication_name: cscloud_blog
 ---
 
@@ -184,13 +184,6 @@ https://aws.amazon.com/guardduty/pricing/
 https://aws.amazon.com/security-hub/cspm/pricing/
 
 https://docs.aws.amazon.com/guardduty/latest/ug/guardduty-organization-policies-how-it-works.html
-
-## 今回確認できていないこと
-
-- SCP で拒否された API 操作が、GuardDuty の Finding の起点になるか
-- 従来方式で設定済みの自動有効化が、新規アカウントへの適用時に SCP の影響を受けるか
-- Security Hub CSPM の宣言型ポリシーや、新しい Security Hub での動作
-- クロスリージョン集約の複製にかかる時間
 
 ## まとめ
 
