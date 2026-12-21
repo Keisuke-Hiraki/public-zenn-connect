@@ -2,7 +2,7 @@
 title: "2027年のセキュリティ運用の現場のあり方に思いを馳せる"
 emoji: "🗓️"
 type: "idea"
-topics: ["security", "cloud", "vulnerability", "ransomware", "riskmanagement"]
+topics: ["security", "riskmanagement"]
 published: false
 publication_name: cscloud_blog
 ---
