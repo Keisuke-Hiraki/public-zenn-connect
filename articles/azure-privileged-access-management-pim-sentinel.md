@@ -9,9 +9,9 @@ publication_name: cscloud_blog
 
 こんにちは、CSC の [CloudFastener](https://cloud-fastener.com/) というプロダクトで TAM のポジションで働いている平木です！
 
-Azure で共通クラウド基盤を作るとき、管理者権限をどう管理するかは必ず話題になります。
+クラウド環境で共通基盤を作るとき、管理者権限をどう管理するかは必ず話題になります。
 
-今回はこれから特権管理を検討する方向けに、一般的な考え方と Azure での役割分担を整理します。取り上げる製品は、よく名前が挙がる Microsoft Entra Privileged Identity Management（以下 Entra PIM）と Microsoft Sentinel です。
+今回は Azure 環境においてこれから特権管理を検討する方向けに、一般的な考え方と Azure での役割分担を整理します。取り上げる製品は、よく名前が挙がる Microsoft Entra Privileged Identity Management（以下 Entra PIM）と Microsoft Sentinel です。
 
 :::message
 **この記事の 4 行まとめ**
