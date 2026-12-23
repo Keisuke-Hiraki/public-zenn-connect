@@ -3,7 +3,7 @@ title: "Azure の特権管理の考え方と Entra PIM・Sentinel の役割を�
 emoji: "🔐"
 type: "tech"
 topics: ["azure", "security", "entraid", "sentinel", "pim"]
-published: false
+published: true
 publication_name: cscloud_blog
 ---
 
